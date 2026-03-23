@@ -1,0 +1,160 @@
+<main class="page">
+    
+  <section class="header-section">
+    <div class="red-accent"></div>
+    <h1>Contact Us</h1>
+    <p>
+        Get in Touch with Us - We're Here to Help You Achieve Your Goals
+
+</p>
+  </section>
+  
+
+
+  <div class="contact-container">
+  <!-- Left Section -->
+  <div class="left-section">
+    <!-- Tabs -->
+    <div class="tabs">
+      <button 
+        class="tab-btn" 
+        [class.active]="activeTab === 'address'"
+        (click)="setActiveTab('address')">
+        Address
+      </button>
+      <button 
+        class="tab-btn" 
+        [class.active]="activeTab === 'maps'"
+        (click)="setActiveTab('maps')">
+        Google Maps
+      </button>
+    </div>
+
+    <!-- Address Content -->
+    <div *ngIf="activeTab === 'address'" class="content">
+      <div class="company-list">
+        <div *ngFor="let company of companies" class="company-item">
+          <div class="company-icon">
+            <span class="icon">{{ company.flag }}</span>
+          </div>
+          <div class="company-info">
+            <h3>{{ company.name }}</h3>
+            <p>{{ company.address }}</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Phone and Contact Info -->
+      <div class="contact-info">
+        <div class="info-section">
+          <h4>Phone</h4>
+          <p>{{ phone }}</p>
+        </div>
+        <div class="info-section">
+          <h4>Reach Us</h4>
+          <p>{{ email }}</p>
+        </div>
+        <div class="info-section">
+          <h4>Connect with us</h4>
+       <div class="social-icons">
+  <a href="#" class="social-link" title="Facebook">
+    <img src="fb-color.png" alt="Facebook" width="20" height="20" />
+  </a>
+  <a href="#" class="social-link" title="Instagram">
+    <img src="insta-color.png" alt="Instagram" width="20" height="20" />
+  </a>
+  <a href="#" class="social-link" title="Twitter">
+    <img src="twitter-color.png" alt="Twitter" width="20" height="20" />
+  </a>
+  <a href="#" class="social-link" title="LinkedIn">
+    <img src="linkedin-color.png" alt="LinkedIn" width="20" height="20" />
+  </a>
+</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Maps Content (placeholder) -->
+    <div *ngIf="activeTab === 'maps'" class="content maps-placeholder">
+
+  <div class="map-grid">
+    
+    <!-- Kathmandu -->
+    <div class="map-box">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4217359.5214277515!2d78.59758516372186!3d28.253875311091154!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb190fef7e6b3d%3A0xd646510b5dc0bc1a!2sNITV%20Nepal%20Limited.!5e1!3m2!1sen!2sus!4v1773980712855!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>      <p>Bansbari, Kapan Marg, Kathmandu, Nepal</p>
+    </div>
+
+    <!-- Tokyo -->
+    <div class="map-box">
+      <iframe src="https://www.google.com/maps?q=Tokyo&output=embed"></iframe>
+      <p>Machiya, Arakawa-ku, Tokyo</p>
+    </div>
+
+    <!-- Delhi (bottom left only) -->
+    <div class="map-box">
+      <iframe src="https://www.google.com/maps?q=Delhi&output=embed"></iframe>
+      <p>New IT Venture India Pvt. Ltd, Delhi</p>
+    </div>
+
+  </div>
+
+</div>
+  </div>
+
+  <!-- Right Section - Contact Form -->
+  <div class="right-section">
+    <form (ngSubmit)="onSubmit()" class="contact-form">
+      <div class="form-group">
+        <input 
+          type="text" 
+          [(ngModel)]="formData.fullName"
+          name="fullName"
+          placeholder="Full Name" 
+          class="form-input">
+      </div>
+
+      <div class="form-group">
+        <input 
+          type="email" 
+          [(ngModel)]="formData.email"
+          name="email"
+          placeholder="you@youremail.com" 
+          class="form-input">
+      </div>
+
+      <div class="form-group">
+        <input 
+          type="tel" 
+          [(ngModel)]="formData.phone"
+          name="phone"
+          placeholder="Enter your phone number" 
+          class="form-input">
+      </div>
+
+      <div class="form-group">
+        <textarea 
+          [(ngModel)]="formData.message"
+          name="message"
+          placeholder="Your Message" 
+          class="form-textarea"
+          rows="5"></textarea>
+      </div>
+
+      <div class="form-group recaptcha-group">
+        <div class="g-recaptcha">
+          <div class="recaptcha-box">
+            <input type="checkbox" id="recaptcha-checkbox">
+            <label for="recaptcha-checkbox">I'm not a robot</label>
+            <div class="recaptcha-logo">
+              <small>reCAPTCHA<br>Privacy – Terms</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button type="submit" class="submit-btn">Send Message</button>
+    </form>
+  </div>
+</div>
+
+  </main>

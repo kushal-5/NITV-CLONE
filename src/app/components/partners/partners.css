@@ -1,0 +1,133 @@
+
+main.page {
+  position: relative;
+  z-index: 1;
+  padding-top: 20rem; 
+  padding-bottom: 1px;/* wave already takes space */
+}
+main {
+  padding: 4rem 2rem;
+  max-width: 1400px;
+  max-height: 400px;
+  margin: 0 auto;
+  color: #333;
+  line-height: 1.6;
+}
+
+
+
+.header-section {
+  text-align: center;
+  margin-bottom: 1rem;
+  margin-top: 1rem;
+
+}
+
+.red-accent {
+  width: 60px;
+  height: 5px;
+  background: #c41e3a;
+  margin: -19rem auto 1rem;
+}
+
+.header-section h1 {
+  font-size: 3rem;
+  color: #0f3b7c;
+  margin-bottom: 1rem;
+  font-weight: 900;
+  letter-spacing: -1.5px;
+  margin-top: -1rem;
+}
+
+
+.header-section p {
+  font-size: 1.2rem;
+  color: #666;
+  max-width: 800px;
+  margin: 0 auto 4rem;
+}
+.slider-wrapper {
+  display: flex;
+  align-items: center; /* Centers arrows vertically */
+  gap: 10px;
+  max-width: 1500px;
+  margin: auto;
+}
+
+.logo-grid {
+  display: grid;
+  /* Creates 5 equal columns and 2 rows */
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(2, auto);
+  gap: 40px;
+  flex-grow: 1;
+}
+
+.logo-box {
+  background: #fff;
+  width: 10rem;
+    height: 8rem;
+  border: 1px solid #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  border-radius: 2px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo-box img {
+  max-width: 90px;
+  max-height: 90px;
+  object-fit: contain; /* Prevents logo distortion */
+}
+
+.arrow {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  color: #888;
+}
+
+.arrow:hover {
+  background: #f8f8f8;
+  color: #333;
+}
+
+.stats-section {
+  background-color: #001f5f; /* Dark Blue from your image */
+  color: white;
+  padding: 30px 10px;
+  margin-top: 4rem;
+  display: flex;
+  justify-content: space-around; /* Spreads items evenly */
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+  width: 100%;
+}
+
+.stat-item {
+  flex: 1; /* Makes each box take up equal space */
+  padding: 10px;
+}
+
+.stat-item h2 {
+  font-size: 3rem; /* Large numbers */
+  margin: 0 0 10px 0;
+  font-weight: bold;
+}
+
+.stat-item p {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  opacity: 0.9; /* Makes the text slightly softer than the white numbers */
+  margin: 0;
+}
+
+
+
+

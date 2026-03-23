@@ -1,0 +1,219 @@
+/* Main Content */
+
+/* 
+/* .wave-top svg {
+  display: block;
+  width: 100%;
+  height: 400px; /* increase to make the curve more visible */
+
+
+main.about-page {
+  position: relative;
+  z-index: 1;
+  background-color: #eeecf3;
+  padding-top: 0; /* wave already takes space */
+}
+main {
+  padding: 4rem 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  color: #333;
+  line-height: 1.6;
+  background-color: #eeecf3;
+}
+
+
+.header-section {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.red-accent {
+  width: 60px;
+  height: 4px;
+  background: #c41e3a;
+  margin: 0 auto 1.5rem;
+}
+
+.header-section h1 {
+  font-size: 3.5rem;
+  color: #0f3b7c;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+
+.header-section p {
+  font-size: 1.3rem;
+  color: #666;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.about-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+image-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+}
+.image-top img{
+    width: 100%;
+    height: 80%;
+}
+
+
+
+
+/* Right Column - Content */
+.content-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.content-block h2 {
+  font-size: 1.5rem;
+  color: #000000;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.content-block p {
+  color: #555;
+  line-height: 1.6;
+  text-align: justify;
+  font-size: 1rem;
+}
+
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  background: #c41e3a;
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  width: fit-content;
+  border: 2px solid #c41e3a;
+  cursor: pointer;
+}
+
+.cta-button:hover {
+  background: #a01530;
+  border-color: #a01530;
+  transform: translateX(5px);
+}
+
+.cta-button svg {
+  width: 20px;
+  height: 20px;
+  transition: transform 0.3s ease;
+}
+
+.cta-button:hover svg {
+  transform: translateX(3px);
+}
+
+.scroll-to-top {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #3d7eb8 0%, #0f3b7c 100%);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(15, 59, 124, 0.3);
+  transition: all 0.3s ease;
+  z-index: 999;
+}
+
+.scroll-to-top:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(15, 59, 124, 0.4);
+}
+
+/* Responsive
+@media (max-width: 1024px) {
+  .about-container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .image-wrapper {
+    max-width: 350px;
+  }
+
+  .image-top {
+    height: 220px;
+    margin-bottom: -30px;
+  }
+
+  .image-bottom {
+    height: 180px;
+  }
+}
+
+@media (max-width: 768px) {
+  main {
+    padding: 2rem 1rem;
+  }
+
+  .header-section h1 {
+    font-size: 2rem;
+  }
+
+  .header-section p {
+    font-size: 1rem;
+  }
+
+  .content-block h2 {
+    font-size: 1.5rem;
+  }
+
+  .content-block p {
+    font-size: 0.95rem;
+    text-align: left;
+  }
+}
+
+@media (max-width: 480px) {
+  main {
+    padding: 1.5rem 1rem;
+  }
+
+  .header-section h1 {
+    font-size: 1.5rem;
+  }
+
+  .content-block h2 {
+    font-size: 1.3rem;
+  }
+
+  .scroll-to-top {
+    width: 45px;
+    height: 45px;
+    bottom: 1rem;
+    right: 1rem;
+    font-size: 1.2rem;
+  }
+} */

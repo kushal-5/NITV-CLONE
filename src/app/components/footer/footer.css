@@ -1,0 +1,96 @@
+.footer-container {
+  padding: 40px 10% 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  border-top: 1px solid #eee;
+  position: relative;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 200px;
+}
+
+.telesa-logo{
+    width: 150px;
+    height: 60px;
+    margin-left: -15px;
+}
+
+.footer-column h3 {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+/* List Styles */
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 12px;
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #004085; /* Professional blue from your image */
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.footer-column ul li a:hover {
+  text-decoration: underline;
+}
+
+/* License & Brand Text */
+.brand-info p, .license-info p {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  margin: 5px 0;
+  color: #555;
+}
+
+.license-info span {
+  display: block;
+  font-weight: bold;
+}
+
+/* Social Icons */
+.social-icons {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+.social-icons i {
+  background: #888;
+  color: white;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+}
+
+/* Bottom Bar */
+.footer-bottom {
+  margin-top: 40px;
+  text-align: center;
+  border-top: 1px solid #ddd;
+  padding-top: 20px;
+  font-size: 0.85rem;
+  color: #777;
+}
+
