@@ -9,16 +9,14 @@ import { Contact } from "../../components/contact/contact";
 import { Footer } from "../../components/footer/footer";
 @Component({
   selector: 'app-home',
-  imports: [Header, Hero, About, Solution, Choose, Partners, Contact, Footer  ],
+  imports: [ Hero, About, Solution, Choose, Partners, Contact ],
   template: `
-  <app-header></app-header>
   <app-hero></app-hero>
   <app-about></app-about>
   <app-solution ></app-solution>
   <app-choose></app-choose>
   <app-partners></app-partners>
   <app-contact></app-contact>
-  <app-footer></app-footer>
   `,
   styleUrl: './home.css',
 })

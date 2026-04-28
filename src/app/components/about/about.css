@@ -9,7 +9,6 @@
 
 main.about-page {
   position: relative;
-  z-index: 1;
   background-color: #eeecf3;
   padding-top: 0; /* wave already takes space */
 }
@@ -19,7 +18,7 @@ main {
   margin: 0 auto;
   color: #333;
   line-height: 1.6;
-  background-color: #eeecf3;
+  background-color: #0d0b10;
 }
 
 

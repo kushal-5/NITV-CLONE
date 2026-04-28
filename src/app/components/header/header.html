@@ -13,7 +13,9 @@
 
         <div class="social-links">
           <a href="#" aria-label="Facebook"><img class="icon-img" src="facebook.png" alt="" /></a>
-          <a href="#" aria-label="Instagram"><img class="icon-img" src="white-insta.png" alt="" /></a>
+          <a href="#" aria-label="Instagram"
+            ><img class="icon-img" src="white-insta.png" alt=""
+          /></a>
           <a href="#" aria-label="X"><img class="icon-img" src="twitter.png" alt="" /></a>
           <a href="#" aria-label="LinkedIn"><img class="icon-img" src="linkedin2.png" alt="" /></a>
         </div>
@@ -36,43 +38,71 @@
       <img src="itlogo.png" alt="logo" />
 
       <nav>
-        <li class="nav-item">
-          <a href="#">
-            <span class="nav-jp">私たちについて
-</span>
-            <span class="nav-en">ABOUT US</span>
-          </a>
-        </li>
+        <ul class="nav-menu">
+          <!-- ABOUT US -->
+          <li class="nav-item dropdown">
+            <a href="#">
+              <span class="nav-jp">私たちについて</span>
+              <span class="nav-en">ABOUT US</span>
+            </a>
 
-        <li class="nav-item">
-          <a href="#">
-            <span class="nav-jp">ソリューション</span>
-            <span class="nav-en">SOLUTIONS</span>
-          </a>
-        </li>
+            <ul class="dropdown-menu right">
+              <li><a href="#">About NITV</a></li>
+              <li><a href="#">Our Story</a></li>
+              <li><a href="#">Leadership</a></li>
+              <li><a href="#">Why Choose Us</a></li>
+            </ul>
+          </li>
 
-        <li class="nav-item">
-          <a href="#">
-            <span class="nav-jp">サービス</span>
-            <span class="nav-en">SERVICES</span>
-          </a>
-        </li>
+          <!-- SOLUTIONS -->
+          <li class="nav-item dropdown">
+            <a href="#">
+              <span class="nav-jp">ソリューション</span>
+              <span class="nav-en">SOLUTIONS</span>
+            </a>
 
-        <li>
-          <a href="#">
-            <span class="nav-jp">採用情報</span>
-            <span class="nav-en">CAREERS</span>
-          </a>
-        </li>
+            <ul class="dropdown-menu right">
+              <li><a href="#">Media & Entertainment (OTT/ IPTV)</a></li>
+              <li><a href="#">Fintech Platform</a></li>
+              <li><a href="#">Cloud Solutions</a></li>
+              <li><a href="#">Teleco Core Solutions</a></li>
+              <li><a href="#">Playout Solutions</a></li>
+            </ul>
+          </li>
 
-        <li>
-          <a href="#">
-            <span class="nav-jp">お問い合わせ</span>
-            <span class="nav-en">CONTACT US</span>
-          </a>
-        </li>
+          <!-- SERVICES -->
+          <li class="nav-item dropdown">
+            <a href="#">
+              <span class="nav-jp">サービス</span>
+              <span class="nav-en">SERVICES</span>
+            </a>
+
+            <ul class="dropdown-menu right">
+              <li><a href="#">Software Development</a></li>
+              <li><a href="#">Infra Management Service</a></li>
+              <li><a href="#">Support For Recruitment</a></li>
+              <li><a href="">WORLD TV GO</a></li>
+                            <li><a href="">NITV Mobile Service</a></li>
+                                        <li><a href="">Talent Solutions</a></li>
+
+            </ul>
+          </li>
+
+          <li>
+            <a routerLink="/careers">
+              <span class="nav-jp">採用情報</span>
+              <span class="nav-en">CAREERS</span>
+            </a>
+          </li>
+
+          <li>
+            <a routerLink="/contact">
+              <span class="nav-jp">お問い合わせ</span>
+              <span class="nav-en">CONTACT US</span>
+            </a>
+          </li>
+        </ul>
       </nav>
     </div>
   </div>
 </header>
-

@@ -1,13 +1,25 @@
 import { Component, HostListener } from '@angular/core';
-import { Home } from './pages/home/home';
-import { NgIf } from '@angular/common';  // <-- Add this
+import { NgIf } from '@angular/common';
+import { RouterOutlet } from '@angular/router';
+
+import { Header } from './components/header/header';
+import { Footer } from './components/footer/footer';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [Home, NgIf],  // <-- Add NgIf here
+  imports: [
+    NgIf,
+    RouterOutlet,
+    Header,   
+    Footer    
+  ],
   template: `
-    <app-home></app-home>
+    <app-header></app-header>
+
+    <router-outlet></router-outlet>
+
+    <app-footer></app-footer>
 
     <button
       class="scroll-to-top"
